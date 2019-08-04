@@ -59,7 +59,7 @@ In the module build.gradle file, add the following configuration:
 publish {
     userOrg = 'elastos'
     groupId = 'org.elastos'
-    artifactId = 'hivesdk'
+    artifactId = 'hive'
     publishVersion = '0.1.0'
     desc = 'Elastos.NET.Hive.Java.SDK'
     website = 'https://github.com/elastos/Elastos.NET.Hive.Java.SDK'
@@ -92,7 +92,7 @@ In your project with gradle management,  add following statements in module's **
 
 ```java
 dependencies {
-    implementation 'org.elastos:hivesdk:0.1.0'
+    implementation 'org.elastos:hive:0.1.0'
 }
 ```
 While in project with **maven** management, add the following statements as it's dependency: 
@@ -100,7 +100,7 @@ While in project with **maven** management, add the following statements as it's
 ```java
 <dependency>
   <groupId>org.elastos</groupId>
-  <artifactId>hivesdk</artifactId>
+  <artifactId>hive</artifactId>
   <version>0.1.0</version>
   <type>pom</type>
 </dependency>
